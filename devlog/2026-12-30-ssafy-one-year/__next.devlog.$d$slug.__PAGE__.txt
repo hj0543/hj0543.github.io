@@ -1,0 +1,126 @@
+1:"$Sreact.fragment"
+2:I[22016,["/_next/static/chunks/0q654p4lxvnny.js","/_next/static/chunks/19jg6bp8o2ee7.js","/_next/static/chunks/1u4gyquc--4nr.js"],""]
+3:I[5014,["/_next/static/chunks/0q654p4lxvnny.js","/_next/static/chunks/19jg6bp8o2ee7.js","/_next/static/chunks/1u4gyquc--4nr.js"],"default"]
+4:I[73428,["/_next/static/chunks/0q654p4lxvnny.js","/_next/static/chunks/19jg6bp8o2ee7.js","/_next/static/chunks/1u4gyquc--4nr.js"],"default"]
+5:T347c,<p>오늘은 SSAFY 수료식이다.</p>
+<p>작년 이맘때, 아니 그보다 일주일쯤 전이었나. SSAFY 합격 발표가 났을 때 나는 혼자 Python 기초를 공부하고 있었다.</p>
+<p>1월에 강의실에 처음 들어설 때는 VS Code가 무엇인지도 몰랐다. 1년 뒤에 얼마나 달라져 있을지 궁금했는데, 그 1년이 오늘로 끝난다. 1학기와 프로젝트 회고는 따로 써 두었으니, 이 글에서는 한 해를 이어서 돌아보려 한다.</p>
+<img src="/devlog/images/2026-12-30-ssafy-one-year/certificate.png" alt="SSAFY 수료증 — 총 1,725시간 이수, 우수 등급(상위 30% 이내), 이름과 생년월일 모자이크 처리" width="1191" height="1684" loading="lazy" style="display: block; width: min(100%, 420px); margin-inline: auto" /><p>나는 실습코치 OJT를 받는 중이라 서울에서 수료식에 참석한다. 친했던 교육생들과 마지막을 함께하지 못해 많이 아쉽다.</p>
+<p>수료식에서는 캠퍼스별로 네 명을 선정해 상을 준다. 나는 명단에 들지 못했다. 수상 기준은 잘 모르지만, 성적이 다는 아닌 것 같다.</p>
+<p>그래도 실습코치 교육을 같이 받는 교육생들, 기존 실습코치님들과 사진을 많이 남겼다. 수료식을 마치고는 너무 피곤해서 집에 오자마자 잠들었다. 그래서 회고의 마무리는 다음 날 이어서 쓴다.</p>
+<h2>그만두고 시작한 1년</h2>
+<p>SSAFY에 오기 전에는 수학학원에서 수학팀 팀장으로 일했다. 스프레드시트에 Apps Script까지 써서 진도 기록과 진단평가 채점을 자동화했지만, 시트 밖으로는 나가지 못했다. 학생들에게 만들어 주고 싶은 것이 있어도 만들 줄 몰랐다.</p>
+<p>입과하려면 합격 발표 전에 퇴사해야 했다. 떨어지면 계획 없이 퇴사한 바보가 될 것 같았다. <a href="/devlog/2026-11-02-ssafy-admission">합격까지의 이야기</a>는 따로 적어 두었다.</p>
+<h2>1학기 — 혼자 공부하고, 같이 풀었다</h2>
+<p>첫 월말평가 전날 밤, 풀리지 않는 문제 앞에서 내가 여기 있어도 되는 사람인지 의심했다. 결과도 생각보다 나빴다.</p>
+<p>그 뒤로 수업이 끝나면 그날 따라 친 코드를 빈 화면에서 다시 써 봤다. 아침 7시 전에 일어나 알고리즘 문제를 풀고, 틀린 문제는 막힌 이유를 적어 두었다가 다시 풀었다.</p>
+<p>혼자서만 한 건 아니다. 처음 짝이 된 페어는 독학으로 개발을 공부하다 온 사람이었고, 알고리즘 공부에 의욕이 대단했다. 모르는 것이 생길 때마다 옆에서 물어보며 자극을 많이 받았다. 그래서 그 페어가 운영하는 스터디에 들어가고 싶었다.</p>
+<p>들어가기가 쉽지는 않았다. 복수전공을 했거나 다른 부트캠프를 수료해 이미 개발 경험이 있는 교육생이 많았다. 스터디원 한 명은 백준 실버 4 문제 정도는 풀 수 있어야 한다는 조건을 내걸었다. 그때부터 SSAFY, 잠, 알고리즘 세 가지만으로 살았다. 브론즈 문제부터 차근차근 풀어 실버 4에 올랐다.</p>
+<p>스터디에 들어간 뒤에는 여덟 명이 일주일에 세 번 함께 알고리즘 문제를 풀었다. 매번 반복되는 공지와 풀이 확인이 번거로워 <a href="/devlog/2026-08-08-discord-study-bot">Discord 봇</a>을 만들었다. 내가 만든 것을 다른 사람이 쓴 건 그때가 처음이었다.</p>
+<p>SW 역량테스트에서는 A+ 등급을 받았고, 1학기를 반 1등으로 마쳤다. <a href="/devlog/2026-10-13-ssafy-semester1">1학기 회고</a>에 이 시기를 더 자세히 적었다.</p>
+<h2>네 번의 프로젝트</h2>
+<table>
+<thead>
+<tr>
+<th>시기</th>
+<th>프로젝트</th>
+<th>팀</th>
+<th>맡은 일</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>5~6월</td>
+<td><a href="/projects/homefit">Homefit</a> · 개인 맞춤 부동산 추천</td>
+<td>2명</td>
+<td>기획, 프론트엔드·백엔드</td>
+<td>구현 완료, 외부 배포는 못 함</td>
+</tr>
+<tr>
+<td>7~8월</td>
+<td><a href="/projects/ait">Ait</a> · AI 모의면접과 화상 스터디</td>
+<td>6명</td>
+<td>프론트엔드 리더</td>
+<td>수상 없음</td>
+</tr>
+<tr>
+<td>8~9월</td>
+<td><a href="/projects/dodam">도담</a> · 금융 코치</td>
+<td>5명</td>
+<td>팀장, 백엔드, 발표</td>
+<td>우수상(2등)</td>
+</tr>
+<tr>
+<td>10~11월</td>
+<td><a href="/projects/geomate">Geomate</a> · 기하 학습 앱</td>
+<td>6명</td>
+<td>팀장, 프론트엔드·AI, 발표</td>
+<td>원스토어 출시, 지역 본선 우수상(1등), 전국 결선 입상</td>
+</tr>
+</tbody></table>
+<p><strong>Homefit</strong>에서는 버튼 하나가 눌린 뒤 데이터가 어디서 와서 어디로 가는지를 처음으로 직접 이어 봤다. 마감을 며칠 앞두고 열어 본 AI 챗봇은 예산을 두 번이나 말해 줘도 답 대신 질문만 돌려줬다. 서버가 앞선 대화를 기억하지 못한다는 걸 그때 알았다. 둘이서 기능을 나눠 맡다 보니 서로의 코드를 깊이 보지 못한 점은 아쉬웠다.</p>
+<p><strong>Ait</strong>에서 내 첫 커밋은 화면이 아니라 규칙 문서였다. 여러 사람이 만든 화면이 하나의 서비스로 보이려면 같은 상태를 같은 말로 불러야 했다. 그런데 정작 예외가 필요한 화면에서는 AI 에이전트가 그 문서를 근거로 수정을 거부했다. 규칙만큼이나 예외를 판단할 기준도 필요했다. 마감 직전에는 연동과 확인 작업이 몰렸고, 수상으로 이어지지는 않았다.</p>
+<p><strong>도담</strong>에서는 기획을 마칠 무렵 팀원 한 명이 취업해 다섯 명이 남았다. 팀장이 되고 나니 내 기능을 끝내는 것보다 다른 사람의 작업이 시작될 수 있는지가 먼저 보였다. 중간발표에서는 차별점이 부족하다는 피드백을 받았다. 그래서 서비스의 방향을 &#39;얼마를 썼는지 보여 주는 가계부&#39;에서 &#39;무엇을 바꾸면 목표를 앞당길 수 있는지 알려 주는 금융 코치&#39;로 다시 정리했다. 결과는 우수상이었다.</p>
+<p><strong>Geomate</strong>는 <a href="/devlog/2026-10-14-geomate-design">면접 때 말한 지원 이유</a>를 실제로 만들어 본 프로젝트였다. 학원에서 &quot;어디에 선을 그어야 해요?&quot;라고 묻던 학생들에게 직접 돌리고 잘라 볼 수 있는 도형을 주고 싶었다. 한 달 뒤 앱이 스토어에 올라갔고, 전국 결선 부스에서는 처음 보는 사람들이 문제를 풀고 갔다.</p>
+<h2>달라진 것</h2>
+<p><strong>만들고 싶은 것을 만들 수 있게 됐다.</strong> 예전에는 &quot;이런 게 있으면 좋겠다&quot;에서 생각이 멈췄다. 이제는 어떤 화면과 데이터가 필요한지, 무엇부터 확인해야 하는지를 이어서 생각한다. 1년 전에는 스프레드시트 밖으로 못 나갔는데, 올해 마지막에 만든 것은 태블릿 앱이었다.</p>
+<p><strong>짐작으로 고치지 않게 됐다.</strong> Geomate에서 도형을 돌릴 때 화면이 끊겼는데, 처음에는 원인을 두 번이나 잘못 짚었다. 잘못 고치는 비용이 안 고치는 비용보다 컸다. 끊긴 프레임을 직접 재고 나서야 원인을 찾았다. 문제 사진을 읽을 AI 모델도 다섯 개를 같은 사진으로 비교해 골랐다.</p>
+<p><strong>일을 보는 범위가 넓어졌다.</strong> 1학기에는 내가 문제를 풀었는지가 중요했다. 팀장으로 프로젝트를 두 번 하면서는 내가 맡지 않은 파트까지 보게 됐고, 팀을 어떻게 이끌어야 할지도 많이 고민했다.</p>
+<p><strong>덜어 내고 설명할 수 있게 됐다.</strong> 도담의 첫 발표 자료는 만든 기능을 늘어놓은 목록에 가까웠다. 정해진 시간에 다 말하려니 핵심이 흐려져, 왜 만들었는지를 중심으로 다시 짰다. 그러면서 문제 정의부터 해결과 기대 효과까지 하나의 이야기로 잇는 법을 익혔다. Geomate 전국 결선에서는 발표를 5분으로 줄여야 했다. 덜어 낼 때마다 아쉬웠지만, 그만큼 무엇을 꼭 말해야 하는지가 분명해졌다. 자료 제작부터 발표까지 맡아 보니, 발표자는 장표를 만드는 일에도 꼭 참여해야 한다는 걸 알게 됐다.</p>
+<h2>끝내 못 채운 것</h2>
+<p><strong>같은 실수를 반복했다.</strong> Ait에서 마감 직전에 작업이 몰리는 걸 겪고도, Geomate에서 다른 파트의 작업이 언제까지 필요한지를 스프린트 후반에야 알렸다. 아는 것과 고치는 것은 달랐다.</p>
+<p><strong>자격증은 계속 미뤘다.</strong> 기초를 먼저 다지겠다며 미루다 보니 시험 준비가 2학기 프로젝트 마감과 겹쳤다. 11월에 ADsP를 취득했고 정보처리기사는 필기까지 합격했다. 그래도 알고리즘에 매달리던 1학기에 시간을 조금 떼어 하나라도 끝내 두었다면 나았을 것이다.</p>
+<p><strong>실제로 도움이 됐는지 다 확인하지 못했다.</strong> Geomate로 사용 후기를 받고 인터뷰도 했지만, 학생의 정답률이 달라졌는지는 재지 못했다. 앞으로 앱을 다듬으며 이 부분도 확인해 보려고 한다.</p>
+<h2>함께한 사람들</h2>
+<p>학원에서 함께 일하던 선생님 한 분이 먼저 SSAFY 14기로 교육을 받고 있었다. 그분 덕분에 입과를 수월하게 준비했다.</p>
+<p>처음 짝이 된 페어가 없었다면 스터디에 들어갈 생각을 못 했을 것이고, 스터디원들이 없었다면 매일 문제를 열지 못했을 것이다. 누군가 먼저 풀었다는 알림이 뜨면 나도 경쟁심에 VS Code를 켰다.</p>
+<p>Geomate 팀은 각자 사비로 다과를 사 와 아침마다 채워 두었다. 새벽 두 시에 자던 한 달을 버틴 데에는 그런 아침이 있었다.</p>
+<p>실습코치라는 일에 관심을 갖게 된 건 네 분의 실습코치님 덕분이다. 내가 16기 실습코치에 지원할 때는 여러 조언도 해 주셨다. 특히 한 기수 더 남아 계시던 코치님이 모든 일에 앞장서시던 모습이 기억에 남는다.</p>
+<p>1년 동안 SSAFY 생활을 챙겨 주신 교육운영프로님께도 많은 도움을 받았다.</p>
+<p>먼저 길을 알려 준 선생님, 스터디원들, 네 번의 프로젝트를 함께한 팀원들, 코치님들과 프로님, 그리고 1년을 같이 보낸 반 동기들에게 감사드린다.</p>
+<h2>수료 다음</h2>
+<p>12월 21일부터 16기 실습코치 OJT를 받고 있고, 1월 4일부터 6월까지 프로젝트 멘토링과 기획·발표 코칭을 한다. 나도 무엇을 모르는지조차 모르던 교육생이었으니, 같은 자리에서 막힌 사람에게 해 줄 말이 있을 것 같다.</p>
+<p>취업 준비도 함께 한다. 실습코치로 급여를 받는다고 취업이 끝난 것은 아니니, 여기에 안주하지 않으려 한다. 먼저 1학기에 미뤄 둔 자격증부터 채운다. 첫 목표는 정보처리기사 실기 합격이다.</p>
+<p>사이드 프로젝트도 꾸준히 이어 간다. 처음 만든 Homefit은 React로 다시 만들고, 마지막에 만든 Geomate는 문제를 하나씩 다시 검수해 스토어에 새로 올리려고 한다. 학생이 스스로 배우게 돕는 도구를 계속 만들고 싶다는 생각도 그대로다.</p>
+<p>1년 뒤에 얼마나 달라져 있을지 궁금해하던 첫날의 나에게 답한다면, 모르는 것은 여전히 많다고 말해 줄 것이다. 그래도 이제는 모르는 것이 나왔을 때 어디서부터 시작할지는 안다. 젊음의 한 해를 여기에 썼고, 아깝지 않았다.</p>
+<div class="gallery">
+  <img src="/devlog/images/2026-10-13-ssafy-semester1/semester1-academic-award.png" alt="SSAFY 1학기 성적우수상 — 구미1반 1등, 이름 모자이크 처리" width="1191" height="1684" loading="lazy" />
+  <img src="/devlog/images/2026-12-30-ssafy-one-year/dodam-award.png" alt="SSAFY 특화 프로젝트 우수상 — 도담, 구미 1반 2등, 팀원 이름 모자이크 처리" width="1191" height="1684" loading="lazy" />
+  <img src="/devlog/images/2026-12-30-ssafy-one-year/geomate-project-award.png" alt="SSAFY 자율 프로젝트 우수상 — 구미 1반 1등, 팀원 이름 모자이크 처리" width="1191" height="1685" loading="lazy" />
+  <img src="/devlog/images/2026-12-30-ssafy-one-year/geomate-exhibition-award.png" alt="SSAFY 프로젝트 전시발표회 우수상 — Geomate, 전시부문 입상, 팀원 이름 모자이크 처리" width="1191" height="1685" loading="lazy" />
+</div><h2>관련 글</h2>
+<ul>
+<li><a href="/devlog/2026-11-02-ssafy-admission">SSAFY 15기 비전공자 합격 후기</a></li>
+<li><a href="/devlog/2026-10-13-ssafy-semester1">비워 둔 앞자리 — SSAFY 1학기 회고</a></li>
+<li><a href="/devlog/2026-08-17-ait">화면보다 먼저 쓴 문서 — Ait</a></li>
+<li><a href="/devlog/2026-10-13-dodam2">팀장, 그리고 발표자 — 도담</a></li>
+<li><a href="/devlog/2026-11-18-geomate-retrospective">답을 알려 주지 않는 앱 — Geomate 한 달 회고</a></li>
+<li><a href="/devlog/2026-12-07-geomate-regional-to-exhibition">직접 해 봐야 아는 앱을 5분에 — Geomate 지역 본선과 전국 결선 회고</a></li>
+</ul>
+a:X
+f:X
+f:C
+0:{"buildId":"gShY_OvFBN61JFoiiKQdq","data":[{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"@container","children":["$","article",null,{"className":"mx-auto max-w-[760px] px-5 pb-24 pt-8 sm:px-8 sm:pt-10","children":[["$","div",null,{"children":["$","$L2",null,{"href":"/","scroll":false,"className":"text-[13px] text-foreground/65 transition-colors hover:text-accent","children":"← Devlog"}]}],["$","span",null,{"className":"mt-10 flex items-center gap-1.5 font-mono text-[12px] text-foreground/65","children":[["$","$L3",null,{"iconNode":[["path",{"d":"M8 2v3","key":"1ioesn"}],["path",{"d":"M16 2v3","key":"otl347"}],["rect",{"x":"3","y":"3","width":"18","height":"18","rx":"2","key":"h1oib"}],["path",{"d":"M3 9h18","key":"1pudct"}],["path",{"d":"M8 13h.01","key":"1sbv64"}],["path",{"d":"M12 13h.01","key":"y0uutt"}],["path",{"d":"M16 13h.01","key":"wip0gl"}],["path",{"d":"M8 17h.01","key":"p3bg7i"}],["path",{"d":"M12 17h.01","key":"p32p05"}],["path",{"d":"M16 17h.01","key":"ql8jdd"}]],"className":"lucide-calendar-days","aria-hidden":"true","size":13,"strokeWidth":1.7}],"2026-12-30"]}],["$","h1",null,{"className":"mt-4 text-3xl font-bold leading-tight tracking-[-0.025em] text-foreground sm:text-[2.25rem]","children":"젊음과 열정을 쏟은 1,725시간 — SSAFY 15기를 수료하며"}],["$","$L4","stats:2026-12-30-ssafy-one-year",{"slug":"2026-12-30-ssafy-one-year","recordVisit":true,"className":"mt-4"}],["$","p",null,{"className":"mt-4 text-[16px] leading-7 text-foreground/70","children":"수학학원 팀장을 그만두고 들어온 SSAFY를 수료했다. 1학기의 공부와 스터디, 네 번의 팀 프로젝트를 지나며 달라진 것과 끝내 못 채운 것, 수료 후에 이어 갈 일을 적는다."}],["$","div",null,{"className":"mt-6 flex flex-wrap gap-1.5","children":[["$","span","SSAFY",{"className":"rounded-full border border-ink/12 bg-ink/6 px-2.5 py-1 text-[12px] text-foreground/75","children":"SSAFY"}],["$","span","수료",{"className":"rounded-full border border-ink/12 bg-ink/6 px-2.5 py-1 text-[12px] text-foreground/75","children":"수료"}],["$","span","비전공",{"className":"rounded-full border border-ink/12 bg-ink/6 px-2.5 py-1 text-[12px] text-foreground/75","children":"비전공"}],["$","span","회고",{"className":"rounded-full border border-ink/12 bg-ink/6 px-2.5 py-1 text-[12px] text-foreground/75","children":"회고"}]]}],["$","div",null,{"className":"mt-10 border-t border-ink/10 doc-prose-module__rLTzAW__prose","dangerouslySetInnerHTML":{"__html":"$5"}}],"$L6"]}]}],["$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97053,["/_next/static/chunks/0q654p4lxvnny.js","/_next/static/chunks/19jg6bp8o2ee7.js","/_next/static/chunks/1u4gyquc--4nr.js"],"default"]
+15:I[97367,["/_next/static/chunks/0q654p4lxvnny.js","/_next/static/chunks/19jg6bp8o2ee7.js"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:I[97367,["/_next/static/chunks/0q654p4lxvnny.js","/_next/static/chunks/19jg6bp8o2ee7.js"],"ViewportBoundary"]
+19:I[97367,["/_next/static/chunks/0q654p4lxvnny.js","/_next/static/chunks/19jg6bp8o2ee7.js"],"MetadataBoundary"]
+1a:I[27201,["/_next/static/chunks/0q654p4lxvnny.js","/_next/static/chunks/19jg6bp8o2ee7.js"],"IconMark"]
+1b:I[39756,["/_next/static/chunks/0q654p4lxvnny.js","/_next/static/chunks/19jg6bp8o2ee7.js"],"default"]
+1c:I[37457,["/_next/static/chunks/0q654p4lxvnny.js","/_next/static/chunks/19jg6bp8o2ee7.js"],"default"]
+6:["$","$L14","comments:2026-12-30-ssafy-one-year",{"slug":"2026-12-30-ssafy-one-year"}]
+7:["$","script","script-0",{"src":"/_next/static/chunks/1u4gyquc--4nr.js","async":true}]
+8:["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]
+b:["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L19",null,{"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"젊음과 열정을 쏟은 1,725시간 — SSAFY 15기를 수료하며 · Belog"}],["$","meta","1",{"name":"description","content":"수학학원 팀장을 그만두고 들어온 SSAFY를 수료했다. 1학기의 공부와 스터디, 네 번의 팀 프로젝트를 지나며 달라진 것과 끝내 못 채운 것, 수료 후에 이어 갈 일을 적는다."}],["$","meta","2",{"name":"giscus:backlink","content":"https://hj0543.github.io/devlog/2026-12-30-ssafy-one-year/"}],["$","link","3",{"rel":"icon","href":"/icon.png?icon.3bup3hv08dkxp.png","sizes":"1254x1254","type":"image/png"}],["$","$L1a","4",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1b",null,{"parallelRouterKey":"children","template":["$","$L1c",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1b",null,{"parallelRouterKey":"children","template":["$","$L1c",null,{}]}]]}]
+13:true
+17:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

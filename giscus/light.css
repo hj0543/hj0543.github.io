@@ -1,0 +1,30 @@
+@import url("https://giscus.app/themes/light.css");
+@import url("./heart.css");
+@import url("./comment-box.css");
+@import url("./comments.css");
+
+main {
+  --color-canvas-default: transparent;
+  /* GitHub의 차가운 회색 글자·선을 블로그 톤으로 바꾼다. */
+  --color-fg-default: #22303b;
+  --color-fg-muted: #5b6b78;
+  --color-fg-subtle: #7b8f9d;
+  --color-border-default: rgb(34 48 59 / 14%);
+  --color-border-muted: rgb(34 48 59 / 10%);
+  --color-accent-fg: #2b74a3;
+  --color-canvas-subtle: #eaf3f9;
+  --color-canvas-inset: #eaf3f9;
+  --color-btn-bg: #ffffff;
+  --color-btn-border: rgb(34 48 59 / 14%);
+  --color-btn-hover-bg: #e3f0f9;
+  --color-btn-hover-border: rgb(34 48 59 / 20%);
+  --blog-paper: #ffffff;
+  --blog-sunken: #eaf3f9;
+  --blog-input: #ffffff;
+  --blog-line: rgb(34 48 59 / 14%);
+  --blog-accent: #2b74a3;
+  --blog-accent-deep: #215c82;
+  --blog-accent-soft: #e3f0f9;
+  --blog-accent-ring: rgb(43 116 163 / 18%);
+  --blog-on-accent: #ffffff;
+}
